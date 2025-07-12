@@ -1,0 +1,2 @@
+Welcome to the NEXWAVECYBER wiki
+HEY IT'S BIWOTT
